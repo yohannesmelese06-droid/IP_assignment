@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account | Haramaya University E-Learning Platform</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+<main class="layout">
+
+  <!-- LEFT PANEL -->
+  <section class="left">
+    <div class="brand">
+      <div class="logo">
+        <span class="material-symbols-outlined">school</span>
+        <img src="logo.png" alt="University logo" onerror="this.remove()">
+      </div>
+      <div>
+        <strong>Haramaya University E-Learning Platform</strong>
+        <small>Official Learning Management &amp; Skills Portal</small>
+      </div>
+    </div>
+
+    <div class="intro">
+      <span class="badge">Community Registration</span>
+      <h1>Become Part of a Community That Never Stops Learning.</h1>
+      <p>Create your account and start developing the skills that will shape your future.</p>
+    </div>
+
+    <div class="bottom">
+      <span class="motto">Learn. Develop. Achieve.</span>
+      <span>Main Campus · Dire Dawa, Ethiopia</span>
+    </div>
+  </section>
+
+  <!-- RIGHT PANEL -->
+  <section class="right">
+    <div class="top">
+      <a href="index.html" class="back">
+        <span class="material-symbols-outlined">home</span> Home
+      </a>
+      <span class="signin">Already registered? <a href="login.html">Sign In</a></span>
+    </div>
+
+    <div class="box wide">
+      <!-- Progress -->
+      <div id="progress">
+        <p class="step-text" id="stepText">STEP 1 OF 4 · Personal</p>
+        <div class="bar"><div id="barFill"></div></div>
+        <ol class="labels">
+          <li class="active">1. Personal</li>
+          <li>2. University</li>
+          <li>3. Security</li>
+          <li>4. Interests</li>
+        </ol>
+      </div>
+
+      <form id="registerForm" novalidate>
+        <div class="alert" id="errorBox" role="alert" hidden></div>
+
+        <!-- Step 1 -->
+        <section class="step">
+          <h2>Let's Get to Know You</h2>
+          <div class="grid">
+            <div>
+              <label for="firstName">First Name <span class="star">*</span></label>
+              <div class="field"><input id="firstName" data-required></div>
+            </div>
+            <div>
+              <label for="middleName">Middle Name</label>
+              <div class="field"><input id="middleName"></div>
+            </div>
+            <div class="full">
+              <label for="lastName">Last Name <span class="star">*</span></label>
+              <div class="field"><input id="lastName" data-required></div>
+            </div>
+            <div>
+              <label for="gender">Gender (optional)</label>
+              <div class="field">
+                <select id="gender">
+                  <option value="">Select</option>
+                  <option>Female</option>
+                  <option>Male</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label for="birth">Date of Birth (optional)</label>
+              <div class="field"><input type="date" id="birth"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Step 2 -->
+        <section class="step" hidden>
+          <h2>Your University Details</h2>
+          <label for="uniId">University ID <span class="star">*</span></label>
+          <div class="field"><input id="uniId" data-required></div>
+
+          <label for="email">University Email <span class="star">*</span></label>
+          <div class="field"><input type="email" id="email" data-required></div>
+
+          <label for="department">Department <span class="star">*</span></label>
+          <div class="field"><input id="department" data-required></div>
+        </section>
+
+        <!-- Step 3 -->
+        <section class="step" hidden>
+          <h2>Secure Your Account</h2>
+          <label for="password">Password <span class="star">*</span></label>
+          <div class="field">
+            <input type="password" id="password" autocomplete="new-password" data-required>
+            <button type="button" class="eye" aria-label="Show password">
+              <span class="material-symbols-outlined">visibility</span>
+            </button>
+          </div>
+
+          <label for="confirm">Confirm Password <span class="star">*</span></label>
+          <div class="field">
+            <input type="password" id="confirm" autocomplete="new-password" data-required>
+            <button type="button" class="eye" aria-label="Show password">
+              <span class="material-symbols-outlined">visibility</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Step 4 -->
+        <section class="step" hidden>
+          <h2>What Interests You?</h2>
+          <div class="grid checks">
+            <label><input type="checkbox"> Programming</label>
+            <label><input type="checkbox"> Data Science</label>
+            <label><input type="checkbox"> Cybersecurity</label>
+            <label><input type="checkbox"> Artificial Intelligence</label>
+            <label><input type="checkbox"> Agriculture</label>
+            <label><input type="checkbox"> Business</label>
+          </div>
+        </section>
+
+        <div class="buttons">
+          <button type="button" class="secondary" id="backBtn" hidden>Back</button>
+          <button type="submit" class="login" id="nextBtn">Continue</button>
+        </div>
+      </form>
+
+      <div class="success" id="success" role="status" hidden>
+        Account created successfully! This is a demo, so nothing was saved.
+      </div>
+    </div>
+
+    <footer>Student project demo. Do not enter a real password.</footer>
+  </section>
+</main>
+<script src="auth.js"></script>
+</body>
+</html>

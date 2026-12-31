@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Haramaya University E-Learning Platform</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+<main class="layout">
+
+  <!-- LEFT PANEL -->
+  <section class="left">
+    <div class="brand">
+      <div class="logo">
+        <span class="material-symbols-outlined">school</span>
+        <img src="logo.png" alt="University logo" onerror="this.remove()">
+      </div>
+      <div>
+        <strong>Haramaya University E-Learning Platform</strong>
+        <small>Official Learning Management &amp; Skills Portal</small>
+      </div>
+    </div>
+
+    <div class="intro">
+      <span class="badge">2026 Academic &amp; Skills Portal</span>
+      <h1>Your Journey to Knowledge Starts Here.</h1>
+      <p>Discover new skills, access quality learning resources, and grow with the Haramaya University community.</p>
+    </div>
+
+    <div class="bottom">
+      <span class="motto">Learn. Develop. Achieve.</span>
+      <span>Main Campus · Dire Dawa, Ethiopia</span>
+    </div>
+
+    <!-- Decoration -->
+    <div class="circle one"></div>
+    <div class="circle two"></div>
+    <span class="material-symbols-outlined deco d1" aria-hidden="true">menu_book</span>
+    <span class="material-symbols-outlined deco d2" aria-hidden="true">lightbulb</span>
+    <span class="material-symbols-outlined deco d3" aria-hidden="true">workspace_premium</span>
+  </section>
+
+  <!-- RIGHT PANEL -->
+  <section class="right">
+    <div class="top">
+      <a href="index.html" class="back">
+        <span class="material-symbols-outlined">arrow_back</span> Back to Home
+      </a>
+      <span class="portal">University Portal</span>
+    </div>
+
+    <div class="box">
+      <h2>Welcome back</h2>
+      <p class="muted">Sign in with your Haramaya University email or ID to continue your courses and assessments.</p>
+
+      <form id="loginForm" novalidate>
+        <label for="user">University Email or ID <span class="star">*</span></label>
+        <div class="field">
+          <span class="material-symbols-outlined">badge</span>
+          <input type="text" id="user" autocomplete="username" required>
+        </div>
+        <p class="error" id="userError" role="alert"></p>
+
+        <label for="password">Password <span class="star">*</span></label>
+        <div class="field">
+          <span class="material-symbols-outlined">lock</span>
+          <input type="password" id="password" autocomplete="current-password" required>
+          <button type="button" id="eye" aria-label="Show password">
+            <span class="material-symbols-outlined">visibility</span>
+          </button>
+        </div>
+        <p class="error" id="passwordError" role="alert"></p>
+
+        <div class="row">
+          <label class="remember"><input type="checkbox"> Remember me</label>
+          <a href="#" class="forgot unavailable">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="login">
+          <span class="material-symbols-outlined">login</span> Login
+        </button>
+      </form>
+
+      <div class="divider">OR</div>
+
+      <button type="button" class="sso unavailable">
+        <span class="material-symbols-outlined">account_balance</span>
+        Sign in with Haramaya University SSO
+      </button>
+
+      <p class="message" id="message" role="status"></p>
+
+     <p class="signup">New to the platform? <a href="register.html">Create an Account</a></p>
+    </div>
+
+    <footer>
+      © 2026 Haramaya University E-Learning Platform. All rights reserved.<br>
+      Student project demo. Do not enter a real password.
+    </footer>
+  </section>
+</main>
+<script src="auth.js"></script>
+</body>
+</html>
