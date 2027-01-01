@@ -26,7 +26,7 @@ button, input, select { font: inherit; color: inherit; }
 .btn { display: inline-block; padding: 0.6rem 1.3rem; border: 2px solid var(--orange); border-radius: 8px; background: var(--orange); color: var(--white); font-weight: 600; text-align: center; cursor: pointer; transition: 0.2s; }
 .btn:hover { background:#c2560c; border-color: #c2560c; color: var(--white); }
 .btn-outline { background: transparent; border-color: var(--green); color: var(--green); }
-.btn-light { background: var(--white); border-color: #d8ded9; color: var(--text); }
+.btn-light { background: var(--white); border-color:var(--green); color: var(--green); }
 .btn-outline:hover ,.btn-light:hover{background-color: var(--bg); color: var(--white); border-color: var(--bg);}
 /* Navigation: same color as the page, no line under it */
 .site-header { position: sticky; top: 0; z-index: 10; background: var(--page); }
