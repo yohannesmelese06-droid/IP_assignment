@@ -3,100 +3,124 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CodeNest</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+  <title>Home | Haramaya E-Learning Portal</title>
+  <link rel="icon" href="assets/images/logo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
 </head>
 <body>
-  <div class="page">
-    <header class="navbar">
-      <a href="#" class="logo">CN</a>
-
-      <nav class="menu">
-        <a href="#">Courses</a>
-        <a href="#">Blog</a>
-        <a href="#">Dashboard</a>
-      </nav>
-
-      <div class="actions">
-        <button class="pill" type="button" aria-label="Switch theme" onclick="document.body.classList.toggle('light')">&#9790;</button>
-        <button class="pill" type="button" aria-label="Account menu">
-          <span class="avatar">Y</span> &#9662;
-        </button>
+<!-- HEADER START (later: includes/header.php) -->
+<header class="site-header">
+  <div class="nav">
+    <a href="index.html" class="brand">
+      <img src="assets/images/logo.png" alt="Haramaya University logo">
+      <span>Haramaya E-Learning Portal</span>
+    </a>
+    <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Menu"><span class="icon">menu</span></button>
+    <nav id="navMenu" class="nav-menu">
+      <ul class="links">
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+      </ul>
+      <div class="nav-buttons">
+        <a href="login.html" class="btn btn-light">Sign In</a>
+        <a href="register.html" class="btn">Register</a>
       </div>
-    </header>
+    </nav>
+  </div>
+</header>
+<!-- HEADER END -->
 
-    <main class="hero">
-      <p class="badge">Fresh New Look!</p>
-      <h1>Start here and grow into a confident Developer</h1>
-      <p class="subtitle">Learn by building real projects, one clear lesson at a time.</p>
-      <div class="buttons">
-        <a href="login.html" class="btn">Join Now</a>
-        <a href="#" class="btn btn-outline">Browse Lessons</a>
+<main>
+  <section class="hero">
+    <div class="art art-circle"></div>
+    <div class="art art-ring"></div>
+    <div class="art art-dots"></div>
+    <p class="eyebrow">Now in preview</p>
+    <h1>Your Journey to Becoming a <span class="mark">Skilled Developer</span> Starts Here.</h1>
+    <p class="lead">Learn practical technology skills and build your future with Haramaya University E-Learning.</p>
+    <div class="actions">
+      <a href="register.html" class="btn">Get Started</a>
+      <a href="courses.html" class="btn btn-outline">View Courses</a>
+    </div>
+  </section>
+
+  <section id="learn" class="section">
+    <h2>What will you learn?</h2>
+    <p class="intro">We cover the important topics that help you start building applications.</p>
+    <div class="grid">
+      <a class="card" href="course.html?id=django">
+        <span class="icon">dns</span>
+        <h3>Django</h3>
+        <p>Models, views, templates, forms and authentication.</p>
+        <span class="more">Open course →</span>
+      </a>
+      <a class="card" href="course.html?id=react">
+        <span class="icon">hub</span>
+        <h3>React and Next.js</h3>
+        <p>Server and client side rendering with React and Next.js.</p>
+        <span class="more">Open course →</span>
+      </a>
+      <a class="card" href="course.html?id=sql">
+        <span class="icon">database</span>
+        <h3>SQL Database</h3>
+        <p>Writing SQL, database design and migrations.</p>
+        <span class="more">Open course →</span>
+      </a>
+      <a class="card" href="course.html?id=docker">
+        <span class="icon">deployed_code</span>
+        <h3>Docker</h3>
+        <p>Run your apps in containers with Docker and Compose.</p>
+        <span class="more">Open course →</span>
+      </a>
+      <a class="card" href="course.html?id=apis">
+        <span class="icon">api</span>
+        <h3>APIs</h3>
+        <p>Build APIs that connect your front end and back end.</p>
+        <span class="more">Open course →</span>
+      </a>
+      <a class="card" href="course.html?id=deployment">
+        <span class="icon">cloud_upload</span>
+        <h3>Deployment</h3>
+        <p>Put your projects online so others can use them.</p>
+        <span class="more">Open course →</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq">
+      <div class="faq-item">
+        <h3><button type="button" aria-expanded="false" aria-controls="a1">How long do I have access to the course?</button></h3>
+        <div class="answer" id="a1"><p>Access rules will be set when lessons are published. This platform is still a demo.</p></div>
       </div>
-    </main>
-    <section class="learn">
-  <h2>What will you learn?</h2>
-  <p class="learn-intro">Focus on the skills that matter. These topics will take you from your first page to a working app.</p>
+      <div class="faq-item">
+        <h3><button type="button" aria-expanded="false" aria-controls="a2">How long does it take to complete a course?</button></h3>
+        <div class="answer" id="a2"><p>It depends on the course and how many hours you study each week.</p></div>
+      </div>
+      <div class="faq-item">
+        <h3><button type="button" aria-expanded="false" aria-controls="a3">Do I need to know how to code?</button></h3>
+        <div class="answer" id="a3"><p>No. You can start with the basics.</p></div>
+      </div>
+      <div class="faq-item">
+        <h3><button type="button" aria-expanded="false" aria-controls="a4">Do you offer refunds?</button></h3>
+        <div class="answer" id="a4"><p>There are no paid courses or payments on this platform at the moment.</p></div>
+      </div>
+      <div class="faq-item">
+        <h3><button type="button" aria-expanded="false" aria-controls="a5">Do you offer a student discount?</button></h3>
+        <div class="answer" id="a5"><p>No pricing has been set yet.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
 
-  <div class="cards">
-    <article class="card">
-      <span class="material-symbols-outlined">code</span>
-      <h3>Django</h3>
-      <p>Build web apps with models, views, forms and user accounts.</p>
-    </article>
-    <article class="card">
-      <span class="material-symbols-outlined">web</span>
-      <h3>React and Next.js</h3>
-      <p>Create fast, interactive pages on the server and in the browser.</p>
-    </article>
-    <article class="card">
-      <span class="material-symbols-outlined">database</span>
-      <h3>SQL Database</h3>
-      <p>Design tables, write queries and manage changes to your data.</p>
-    </article>
-    <article class="card">
-      <span class="material-symbols-outlined">deployed_code</span>
-      <h3>Docker</h3>
-      <p>Package your app so it runs the same way on any computer.</p>
-    </article>
-    <article class="card">
-      <span class="material-symbols-outlined">api</span>
-      <h3>APIs</h3>
-      <p>Connect your front end and back end with clean, simple APIs.</p>
-    </article>
-    <article class="card">
-      <span class="material-symbols-outlined">cloud_upload</span>
-      <h3>Deployment</h3>
-      <p>Put your project online so other people can use it.</p>
-    </article>
-  </div>
-</section>
-  </div>
-  <section class="faq">
-  <h2>Frequently Asked Questions</h2>
-
-  <details>
-    <summary>How long can I use a course?</summary>
-    <p>You can use it for as long as your account is active.</p>
-  </details>
-  <details>
-    <summary>How much time does a course take?</summary>
-    <p>It depends on the course and your pace. Most learners study a few hours each week.</p>
-  </details>
-  <details>
-    <summary>Do I need coding experience?</summary>
-    <p>No. Beginner courses start from the basics.</p>
-  </details>
-  <details>
-    <summary>Can I get a refund?</summary>
-    <p>Refund rules will be added before any paid course opens.</p>
-  </details>
-  <details>
-    <summary>Is there a student discount?</summary>
-    <p>Student pricing has not been decided yet.</p>
-  </details>
-</section>
+<!-- FOOTER START (later: includes/footer.php) -->
+<footer>Student project, not an official university service.</footer>
+<!-- FOOTER END -->
+<script src="js/main.js"></script>
 </body>
 </html>

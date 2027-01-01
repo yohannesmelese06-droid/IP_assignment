@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Haramaya E-Learning Portal</title>
+  <link rel="icon" href="assets/images/logo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+<!-- HEADER START (later: includes/header.php) -->
+<header class="site-header">
+  <div class="nav">
+    <a href="index.html" class="brand">
+      <img src="assets/images/logo.png" alt="Haramaya University logo">
+      <span>Haramaya E-Learning Portal</span>
+    </a>
+    <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Menu"><span class="icon">menu</span></button>
+    <nav id="navMenu" class="nav-menu">
+      <ul class="links">
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="dashboard.html" aria-current="page">Dashboard</a></li>
+      </ul>
+      <div class="nav-buttons">
+        <a href="login.html" class="btn btn-light">Sign In</a>
+        <a href="register.html" class="btn">Register</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<!-- HEADER END -->
+
+<main>
+  <div class="art art-circle"></div>
+  <div class="art art-ring"></div>
+  <div class="art art-dots"></div>
+
+  <section class="catalog">
+    <h1>Dashboard</h1>
+    <p class="catalog-lead">Your progress in every course.</p>
+    <p>Progress is saved only in this browser. <a href="courses.html" class="under">See the courses</a>.</p>
+
+    <div class="stats">
+      <div class="stat"><strong id="doneCount">0</strong><span>Lessons done</span></div>
+      <div class="stat"><strong id="startedCount">0</strong><span>Courses started</span></div>
+      <div class="stat"><strong id="percent">0%</strong><span>Overall progress</span></div>
+    </div>
+    <div class="box-card" id="next"></div>
+
+    <h2 class="left">My progress</h2>
+    <div id="progressList"></div>
+    <button type="button" class="btn btn-light" id="resetBtn">Reset progress</button>
+  </section>
+</main>
+
+<!-- FOOTER START (later: includes/footer.php) -->
+<footer>Student project, not an official university service.</footer>
+<!-- FOOTER END -->
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>

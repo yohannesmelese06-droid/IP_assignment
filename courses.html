@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courses | Haramaya E-Learning Portal</title>
+  <link rel="icon" href="assets/images/logo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+<!-- HEADER START (later: includes/header.php) -->
+<header class="site-header">
+  <div class="nav">
+    <a href="index.html" class="brand">
+      <img src="assets/images/logo.png" alt="Haramaya University logo">
+      <span>Haramaya E-Learning Portal</span>
+    </a>
+    <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Menu"><span class="icon">menu</span></button>
+    <nav id="navMenu" class="nav-menu">
+      <ul class="links">
+        <li><a href="courses.html" aria-current="page">Courses</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+      </ul>
+      <div class="nav-buttons">
+        <a href="login.html" class="btn btn-light">Sign In</a>
+        <a href="register.html" class="btn">Register</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<!-- HEADER END -->
+
+<main>
+  <div class="art art-circle"></div>
+  <div class="art art-ring"></div>
+  <div class="art art-dots"></div>
+
+  <section class="catalog">
+    <h1>Courses</h1>
+    <p class="catalog-lead">Learn to build applications with Django, Next.js, and more.</p>
+    <p>Press Start to watch the lessons, or <a href="login.html" class="under">log in</a> first.</p>
+    <div id="courseList"></div>
+  </section>
+</main>
+
+<!-- FOOTER START (later: includes/footer.php) -->
+<footer>Student project, not an official university service.</footer>
+<!-- FOOTER END -->
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>
